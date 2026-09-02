@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋 I'm Tomi</h1>
 
 <p align="center">
-  <strong>Frontend Engineer from 🇦🇷 Argentina</strong>
+  <strong>Full Stack Engineer (frontend-focused) from 🇦🇷 Argentina</strong>
   <br/>
-  Building polished web and mobile experiences with React, React Native & TypeScript.
+  Building polished web and mobile experiences with React, React Native, TypeScript & Node.js.
 </p>
 
 <p align="center">
@@ -24,15 +24,15 @@
 
 # 👨‍💻 About Me
 
-I'm a **Frontend Engineer with 2+ years of professional experience** building React and React Native applications for startups.
+I'm a **Full Stack Engineer (frontend-focused) with 3+ years of experience** building web and mobile applications with React, React Native and TypeScript, plus backend experience with Node.js, Express and MongoDB.
 
-I enjoy transforming ideas into polished products, focusing on clean architecture, performance and delightful user experiences.
+I've worked on B2B and B2C products in fintech and traveltech startups, used by thousands of users, always with a strong focus on UX/UI.
 
-Currently I'm learning backend with Node in order to become a Fullstack Engineer.
+Currently building **Habitia**, a Full Stack SaaS platform for real estate agencies.
 
 ### A few things about me
 
-- ⚛️ React & React Native specialist
+- ⚛️ React & React Native specialist, now going full stack with Node.js
 - 🚀 Passionate about UI/UX and product engineering
 - 🏗️ Building side projects from idea to production
 - 📚 Lifelong learner
@@ -43,6 +43,36 @@ Currently I'm learning backend with Node in order to become a Fullstack Engineer
 ---
 
 # 🚀 Featured Projects
+
+## 🏠 Habitia
+
+<p align="center">
+<a href="https://habitia.app">
+<img src="./assets/habitia.png" width="900" alt="Habitia"/>
+</a>
+</p>
+
+A multitenant Full Stack SaaS platform for real estate agencies, co-founded and built end-to-end (frontend, backend and product). Each agency gets its own branded landing page plus a CRM for managing properties and contracts. The public landing page is already live as a preview of what Habitia will become.
+
+### What I built
+
+- 🏢 Property management module, with Mercado Libre integration for importing and publishing listings.
+- 🔍 The "search results" and "property details" sections for the agencies' landing pages.
+- ⚡ The product landing page itself, scoring a perfect 100/100 on every Lighthouse category.
+
+### Built with
+
+- React
+- TypeScript
+- Node.js
+- Express
+- MongoDB
+
+🔗 **Landing Page Preview:** https://habitia.app
+
+🚧 **Status:** Platform in development
+
+---
 
 ## 🎲 Wavelength Online
 
@@ -73,7 +103,7 @@ A recreation of the popular board game **Wavelength**, allowing friends to play 
 </a>
 </p>
 
-A premium landing page for my dad - a wholesale shoe seller -  with a strong focus on performance and user experience.
+A premium landing page for my dad - a wholesale shoe seller - with a strong focus on performance and user experience.
 
 ### Highlights
 
@@ -105,6 +135,16 @@ A premium landing page for my dad - a wholesale shoe seller -  with a strong foc
 
 </p>
 
+### Backend
+
+<p>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="42"/>
+<img src="https://cdn.simpleicons.org/express/FFFFFF" width="42"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="42"/>
+
+</p>
+
 ### Mobile
 
 <p>
@@ -121,16 +161,10 @@ A premium landing page for my dad - a wholesale shoe seller -  with a strong foc
 
 </p>
 
-### AI
-
-<p>
-
-Claude Code
-
-</p>
-
 ---
+
 ## 📈 GitHub Stats
+
 <p align= "center">
   <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=tomashoj2001&theme=one_dark_pro&exclude_days=Sat%2CSun&excludeDaysLabel=EBEBEB00" />
   <img height="160" src="https://github-readme-stats-tomashoj2001s-projects.vercel.app/api/top-langs/?username=tomashoj2001&theme=one_dark_pro&border_color=FFFFFF&layout=compact" />
