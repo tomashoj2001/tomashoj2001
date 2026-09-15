@@ -14,10 +14,6 @@
   <a href="mailto:tomashojnadel@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-
-  <a href="https://www.upwork.com/freelancers/~014d699c9441313fbb?viewMode=1">
-    <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white"/>
-  </a>
 </p>
 
 ---
@@ -184,10 +180,6 @@ I'm always interested in discussing frontend engineering, startups, side project
 
 <a href="mailto:tomashojnadel@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.upwork.com/freelancers/~014d699c9441313fbb?viewMode=1">
-<img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white"/>
 </a>
 
 </p>
