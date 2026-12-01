@@ -43,7 +43,7 @@ Currently building **Habitia**, a Full Stack SaaS platform for real estate agenc
 ## 🏠 Habitia
 
 <p align="center">
-<a href="https://habitia.app">
+<a href="https://marketing-delta-green.vercel.app">
 <img src="./assets/habitia.png" width="900" alt="Habitia"/>
 </a>
 </p>
@@ -137,6 +137,7 @@ A premium landing page for my dad - a wholesale shoe seller - with a strong focu
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="42"/>
 <img src="https://cdn.simpleicons.org/express/FFFFFF" width="42"/>
+<img src="https://cdn.simpleicons.org/postgresql" width="42"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="42"/>
 
 </p>
