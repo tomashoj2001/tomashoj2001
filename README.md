@@ -3,7 +3,7 @@
 <p align="center">
   <strong>Full Stack Engineer from 🇦🇷 Córdoba, Argentina</strong>
   <br/>
-  Product-minded, with a real eye for design. I build web and mobile products end-to-end with TypeScript, React, Next.js, Node.js, PostgreSQL and MongoDB, from the schema and LLM integrations to the polished interface people actually enjoy using.
+  Product-minded, with a real eye for design. I build web and mobile products end-to-end with TypeScript, React, Next.js, Node.js, PostgreSQL, and MongoDB, from the schema and LLM integrations to the polished interface people actually enjoy using.
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 # 👨‍💻 About Me
 
-I'm a **Full Stack Engineer with 3 years of experience** building B2B and B2C products in fintech, traveltech and proptech startups, including **Vita Wallet**, a fintech app with thousands of users.
+I'm a **Full Stack Engineer with 3 years of experience** building B2B and B2C products in fintech, traveltech, and proptech startups, including **Vita Wallet**, a fintech app with thousands of users.
 
 At **Habitia**, the SaaS I co-founded for real estate agencies, I built an LLM pipeline that turns lease PDFs into validated data, with a human confirming before any database write.
 
@@ -73,7 +73,7 @@ I've also integrated platforms like Mercado Libre and external flight-provider A
 </a>
 </p>
 
-A multitenant SaaS for real estate agencies that I co-founded and built end-to-end (product, architecture and implementation). Each agency gets its own fast, well-designed site plus a CRM for managing properties and lease contracts.
+A multitenant SaaS for real estate agencies that I co-founded and built end-to-end (product, architecture, and implementation). Each agency gets its own fast, well-designed site plus a CRM for managing properties and lease contracts.
 
 ### What I built
 
@@ -97,7 +97,7 @@ Next.js · TypeScript · MongoDB · Vercel AI SDK · Gemini · Zod · Mercado Li
 </a>
 </p>
 
-Website and private admin dashboard for my dad's 50-year footwear wholesale business. He updates factories, catalogs and photo albums himself, no developer needed.
+Website and private admin dashboard for my dad's 50-year footwear wholesale business. He updates factories, catalogs, and photo albums himself, no developer needed.
 
 ### Highlights
 
@@ -194,7 +194,7 @@ LLM integration · Vercel AI SDK · Gemini · Claude
 
 # 🤝 Let's Connect
 
-I'm always up for talking about full stack engineering, AI-powered products, startups or new opportunities.
+I'm always up for talking about full-stack engineering, AI-powered products, startups, or new opportunities.
 
 <p align="center">
 <a href="https://tomashojnadel.dev">
